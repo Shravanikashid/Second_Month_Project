@@ -1,12 +1,12 @@
-Title
+Title:
 
 Predictive Model Using Titanic Dataset
 
-Objective
+Objective:
 
 The objective of this project is to build a predictive model using the Titanic dataset to predict whether a passenger survived or not based on different features such as age, gender, passenger class, fare, etc.
 
-Approach
+Approach:
 
 The Titanic dataset was loaded using Pandas.
 
