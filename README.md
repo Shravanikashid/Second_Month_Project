@@ -2,9 +2,11 @@ Title:
 
 Predictive Model Using Titanic Dataset
 
+
 Objective:
 
 The objective of this project is to build a predictive model using the Titanic dataset to predict whether a passenger survived or not based on different features such as age, gender, passenger class, fare, etc.
+
 
 Approach:
 
@@ -26,6 +28,8 @@ The dataset was split into training (80%) and testing (20%) sets.
 
 A Logistic Regression model was trained using Scikit-learn.
 
+
+
 Model Performance
 
 The model was evaluated using:
@@ -38,7 +42,9 @@ R² Score
 
 The model achieved approximately 80% accuracy, showing that it can reasonably predict passenger survival.
 
-Observations
+
+
+Observations:
 
 Gender and passenger class strongly influence survival.
 
@@ -46,6 +52,8 @@ Female passengers had higher survival rates.
 
 Passengers in higher classes had better chances of survival.
 
-Conclusion
+
+
+Conclusion:
 
 The Logistic Regression model successfully predicted passenger survival with good accuracy. Further improvements can be made using more advanced models such as Random Forest or Gradient Boosting.
